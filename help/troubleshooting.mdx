@@ -93,11 +93,12 @@ Most issues with the Tri-C Style Proofreader have a quick fix. Work through the 
   </Accordion>
 
   <Accordion title="Export downloaded but the document looks different from what I approved">
-    If the exported file does not match what you saw in the proofreader's review panel, the most common cause is that the **source document was a PDF**. Because PDFs are read-only by nature, the proofreader cannot write changes back into the original file format. Instead, it exports the approved text as a new .docx or .txt file, which means the original PDF layout, fonts, and formatting are not preserved.
+    If the exported file does not match what you saw in the proofreader's review panel, the most common causes are complex formatting in the source document or a .doc file that was automatically converted during upload.
 
     **Recommendations:**
-    - Whenever possible, upload **.docx source files** rather than PDFs. Word files support full round-trip editing, so the exported document closely matches the original formatting.
-    - If you only have a PDF, open it in Word first (**File → Open** in Word, which triggers a PDF conversion), make any necessary formatting adjustments, save as .docx, and then upload that file to the proofreader.
+    - **Use .docx source files whenever possible.** Word (.docx) files support full round-trip editing, so the exported document closely matches the original formatting.
+    - **Simplify formatting before uploading.** Documents with heavy use of text boxes, embedded objects, or complex table layouts may not export with perfect fidelity. Reduce formatting complexity in Word before uploading, then reapply your template styles to the exported file.
+    - **For .doc files**, open the file in Word, save as .docx, and re-upload. The conversion step ensures the proofreader reads the document correctly.
 
     For minor formatting discrepancies in Word exports — such as slightly shifted spacing or font substitutions — reapply your template styles in Word after exporting.
   </Accordion>
