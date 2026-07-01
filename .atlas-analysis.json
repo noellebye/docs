@@ -1,0 +1,78 @@
+{
+  "projectType": "saas",
+  "projectName": "Tri-C Style Proofreader",
+  "projectDescription": "An AI-powered proofreading tool that checks marketing copy against Cuyahoga Community College's institutional style guide and AP Style rules to help the marketing department edit faster and more consistently.",
+  "theme": "almond",
+  "primaryColor": "#ef7025",
+  "lightColor": "#eec9bc",
+  "darkColor": "#4fa1ab",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "how-it-works"
+            ]
+          },
+          {
+            "group": "Using the Proofreader",
+            "pages": [
+              "using/submitting-text",
+              "using/reading-suggestions",
+              "using/accepting-changes",
+              "using/batch-documents"
+            ]
+          },
+          {
+            "group": "Style Rules",
+            "pages": [
+              "style/college-style-guide",
+              "style/ap-style-overview",
+              "style/common-corrections",
+              "style/custom-rules"
+            ]
+          },
+          {
+            "group": "Account & Settings",
+            "pages": [
+              "account/login",
+              "account/preferences",
+              "account/team-access"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "help/faq",
+              "help/troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "AP Style rule checking with explanations for each suggestion",
+    "Cuyahoga Community College (Tri-C) institutional style enforcement",
+    "Inline suggestions with accept/reject controls",
+    "Batch document proofreading for high-volume editing",
+    "Custom rule management for department-specific terminology",
+    "Team access so multiple marketing staff can use the same workspace",
+    "Side-by-side original and corrected text view",
+    "Explanation tooltips explaining why each change is recommended"
+  ],
+  "publicApiSurface": [
+    "Text submission interface",
+    "Suggestion review panel",
+    "Accept / reject change controls",
+    "Custom rules editor",
+    "User preferences & notification settings",
+    "Team member management",
+    "Document history log"
+  ]
+}

@@ -1,0 +1,72 @@
+---
+title: "How the Tri-C Style Proofreader Works Under the Hood"
+sidebarTitle: "How It Works"
+description: "Learn how the proofreader applies AP Style and Tri-C institutional rules, generates plain-English suggestions, and ranks each finding by confidence level."
+---
+
+The Tri-C Style Proofreader does more than flag typos — it applies two distinct, professionally maintained rule sets to your copy in a single pass and explains every suggestion it makes. Understanding how the tool works helps you make faster, more confident editing decisions.
+
+## Two rule sets, one pass
+
+Every time you run the proofreader, it checks your copy against AP Style and the Tri-C institutional style guide at the same time. You never have to choose between them or run separate scans. Suggestions from each rule set are color-coded so you always know which standard is driving a recommendation.
+
+<Tabs>
+  <Tab title="AP Style">
+    AP Style (the Associated Press Stylebook) is the industry-standard guide for journalism and institutional communications. The proofreader enforces AP Style rules across several major categories, including:
+
+    - **Numbers and numerals** — spell out numbers one through nine; use figures for 10 and above; always use figures for ages, percentages, and dimensions.
+    - **Titles and capitalization** — capitalize formal titles only when they appear directly before a name; use lowercase for occupational descriptions.
+    - **Abbreviations and acronyms** — spell out organization names on first reference; use standard state abbreviations in datelines, not postal codes.
+    - **Punctuation** — no Oxford comma; use the percent sign (`%`) with a numeral rather than spelling out "percent."
+  </Tab>
+  <Tab title="Tri-C Style">
+    The Tri-C institutional style guide captures the specific terminology, naming conventions, and brand voice that Cuyahoga Community College uses across all official communications. The proofreader enforces rules such as:
+
+    - **College name usage** — "Cuyahoga Community College" on first reference; "Tri-C" (with hyphen, capital C) on subsequent references — never "Tri C" or "triC."
+    - **Campus names** — use the full, official campus name on first reference (e.g., "Eastern Campus," not "East Campus").
+    - **Program and department naming** — match the exact capitalization and punctuation of official program titles as listed in the current college catalog.
+    - **Preferred terminology** — use "student" rather than "learner" in external-facing copy; use "workforce development" (lowercase) unless part of a formal program title.
+  </Tab>
+</Tabs>
+
+## How suggestions are generated
+
+When the proofreader identifies a potential issue, it creates a suggestion that gives you the full context you need to make an informed decision. Every suggestion includes:
+
+- **The flagged text** — the exact word, phrase, or passage that triggered the rule
+- **The rule category** — whether the issue falls under AP Style or Tri-C Style, and the specific rule name
+- **The recommended fix** — the corrected version of the flagged text
+- **A plain-English explanation** — a brief statement describing why the change aligns with the applicable style standard
+
+<Note>
+  Suggestions are never applied to your copy automatically. Every change requires your explicit approval using the **Accept** or **Reject** controls. You remain in full control of your final copy at all times.
+</Note>
+
+## Confidence levels
+
+Not every style issue is black and white. The proofreader assigns a confidence level to each suggestion so you can prioritize your review and apply appropriate judgment to context-dependent recommendations.
+
+| Confidence Level | Meaning | Example |
+|---|---|---|
+| **High** | A clear, unambiguous rule violation with a definitive fix | Writing "tri-c" instead of "Tri-C" |
+| **Medium** | A likely issue that may depend on context or intent | A title that could be either a formal title or a descriptive label |
+| **Low** | A style preference or edge case where reasonable alternatives exist | Word choice that deviates from preferred but is not strictly incorrect |
+
+Filtering by confidence level is available in the suggestion panel — use the **Confidence** filter to focus on High-confidence findings first, then work through Medium and Low items at your own pace.
+
+<CardGroup cols={2}>
+  <Card
+    title="AP Style Overview"
+    icon="newspaper"
+    href="/style/ap-style-overview"
+  >
+    Explore the full list of AP Style rules enforced by the proofreader, with examples and common pitfalls.
+  </Card>
+  <Card
+    title="College Style Guide"
+    icon="book"
+    href="/style/college-style-guide"
+  >
+    Browse the complete Tri-C institutional style guide, including naming conventions, terminology, and brand voice guidelines.
+  </Card>
+</CardGroup>

@@ -1,0 +1,80 @@
+---
+title: "Processing Multiple Documents with Batch Mode"
+sidebarTitle: "Batch Mode"
+description: "Upload up to 25 documents at once, monitor processing in the batch queue, and export all corrected files as a single zip archive when you're done."
+---
+
+Batch mode lets you run the Tri-C Style Proofreader across multiple documents in a single job, so you can review a full campaign's worth of copy without opening files one by one. Once you start a batch, the tool processes everything in the background while you stay focused on other work.
+
+## When to Use Batch Mode
+
+Batch mode is the right choice whenever you are dealing with more than one document at a time. Common scenarios include:
+
+- Running an end-of-semester review of all newsletter issues before archiving them
+- Checking every piece of a campaign — ads, social copy, web pages, and email — in one pass
+- Onboarding a backlog of existing marketing documents to bring them into alignment with updated Tri-C style guidelines
+
+## Starting a Batch Job
+
+<Steps>
+  <Step title='Click "Batch" in the top navigation'>
+    From any screen in the Tri-C Style Proofreader, click **Batch** in the top navigation bar. This opens the batch management view.
+  </Step>
+  <Step title='Click "Add Documents" and select your files'>
+    Click **Add Documents** and use the file picker to select up to **25 files**. Supported formats are **.docx**, **.doc**, and **.txt**. You can select multiple files at once by holding Ctrl (Windows) or Cmd (Mac) while clicking.
+  </Step>
+  <Step title="Name your batch (optional)">
+    Give the batch a descriptive name to make it easy to find later — for example, **"Spring 2025 Campaign"** or **"Fall Newsletter Archive"**. If you skip this step, the batch is labeled with the date and time it was created.
+  </Step>
+  <Step title="Choose your rule set">
+    Select which rules to apply:
+    - **AP Style only** — flags AP Stylebook issues only
+    - **Tri-C Style only** — flags institutional style issues only
+    - **Both** (default) — applies the full rule set across all documents
+
+    The rule set you choose applies to every document in the batch.
+  </Step>
+  <Step title='Click "Run Batch"'>
+    Click **Run Batch** to submit the job. The batch queue view opens automatically and processing begins.
+  </Step>
+</Steps>
+
+## Monitoring Progress
+
+The batch queue view shows a row for each document in your job. Each row displays the document name and its current status:
+
+- **Queued** — Waiting to be processed; the tool works through documents in the order they were added
+- **Processing** — Currently being analyzed
+- **Complete** — Analysis finished; suggestions are ready to review
+- **Error** — The file could not be processed (typically due to a corrupt file or unsupported content)
+
+A progress bar at the top of the queue shows overall batch completion as a percentage.
+
+<Note>
+  You do not need to stay on the batch queue page while your job runs. The Tri-C Style Proofreader processes batches in the background — you can navigate to other parts of the tool, work on a single document, or close the browser tab entirely. When you return to the Batch view, your job and its results will be waiting for you.
+</Note>
+
+## Reviewing Batch Results
+
+Once a document's status shows **Complete**, a suggestion count badge appears next to its name in the queue — for example, **14 suggestions**. Click the document row to open it in the full suggestion panel, which works exactly the same way as single-document mode.
+
+Review, accept, reject, and edit suggestions for each document independently. Changes you make in one document have no effect on the others in the batch.
+
+## Exporting Batch Results
+
+When you are ready to export:
+
+- **Export All** — Click the **Export All** button at the top of the batch queue to download a single **.zip** archive containing all documents in the batch with their accepted changes applied. Files are named to match their originals.
+- **Export individually** — Click into any completed document and use the export controls in that document's toolbar to download just that file as **.docx**, plain text, or a clipboard copy.
+
+## Batch Limits
+
+| Limit | Value |
+|-------|-------|
+| Maximum documents per batch | 25 |
+| Maximum total words per batch | 500,000 |
+| Supported formats | .docx, .doc, .txt |
+
+<Warning>
+  **PDF files are not supported in batch mode.** If you need to proofread a PDF, open it as a single document using the standard upload flow, which imports PDFs as read-only text. See [Submitting Text](/using/submitting-text) for details.
+</Warning>

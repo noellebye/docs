@@ -1,0 +1,112 @@
+---
+title: "Troubleshoot Common Tri-C Style Proofreader Issues"
+sidebarTitle: "Troubleshooting"
+description: "Resolve sign-in errors, blank dashboards, garbled document uploads, stuck batch jobs, and other common problems with the Tri-C Style Proofreader."
+---
+
+Most issues with the Tri-C Style Proofreader have a quick fix. Work through the relevant section below to resolve the problem. If nothing here resolves your situation, contact the marketing tech team using the link at the bottom of this page.
+
+---
+
+## Login & Access
+
+<AccordionGroup>
+  <Accordion title="I see an error after signing in with Microsoft">
+    If you complete the Microsoft sign-in flow and are then shown an error page — such as "Access denied," "Account not found," or a generic error code — your @tri-c.edu account may not yet be provisioned for the Tri-C Style Proofreader.
+
+    **What to do:**
+    1. Note any error code displayed on the screen.
+    2. Email **marketing-tech@tri-c.edu** with your **Tri-C employee ID**, your @tri-c.edu email address, and the error message or code you saw.
+    3. The team will verify your account in the Microsoft 365 directory and activate your access, typically within one business day.
+
+    Do not attempt to create a new account or use a personal Microsoft address — both will fail. Wait for confirmation from marketing-tech@tri-c.edu before trying again.
+  </Accordion>
+
+  <Accordion title="I'm signed in but I see a blank dashboard">
+    A blank or empty dashboard after a successful sign-in is usually caused by a stale browser cache or a failed page load.
+
+    **Try these steps in order:**
+
+    1. **Hard refresh the page** — press **Ctrl+Shift+R** (Windows) or **Cmd+Shift+R** (Mac). This forces the browser to reload all assets rather than serving a cached version.
+    2. **Clear your browser cache** — go to your browser settings, clear cached images and files, then navigate back to [https://proofreader.tri-c.edu](https://proofreader.tri-c.edu) and sign in again.
+    3. **Try a different browser** — if the dashboard loads correctly in another browser, the issue is specific to your primary browser's stored data.
+
+    If the dashboard remains blank after all three steps, contact **marketing-tech@tri-c.edu** with your browser name and version and a description of what you see.
+  </Accordion>
+
+  <Accordion title="I lost admin access">
+    Admin access can be removed by another workspace admin, or it may be lost if your account was re-invited with the Member role by mistake.
+
+    **If another admin is available:**
+    Ask a current workspace admin to navigate to **Settings → Team Access**, locate your account, and either update your role to Admin or remove and re-invite you with the Admin role selected.
+
+    **If no admins remain in the workspace:**
+    Contact **marketing-tech@tri-c.edu** with your employee ID and a brief description of the situation. The marketing tech team can restore admin access directly.
+  </Accordion>
+</AccordionGroup>
+
+---
+
+## Proofreading Issues
+
+<AccordionGroup>
+  <Accordion title="My document uploaded but the text looks garbled">
+    Garbled or scrambled text after upload is almost always caused by a Word document that contains **tracked changes**. When tracked changes are enabled, the file contains both the original and revised versions of the text simultaneously, and the proofreader may read them merged together or out of sequence.
+
+    **How to fix it:**
+    1. Open the original .docx file in Microsoft Word.
+    2. Go to **Review → Accept All** (or **Reject All**, depending on your intent) to resolve all tracked changes.
+    3. Save the file.
+    4. Re-upload the cleaned file to the proofreader.
+
+    If the document also has complex embedded objects, charts, or heavy formatting, simplifying the file before upload often improves results.
+  </Accordion>
+
+  <Accordion title="The proofreader isn't flagging errors I know are there">
+    If you expect the proofreader to flag a specific type of error but no suggestion appears, check two things:
+
+    **1. Rule set selection** — open the rule set selector in the proofreading panel and confirm that the relevant rule set is active. If you are looking for a Tri-C-specific term issue, Tri-C Style (or Both) must be selected. AP Style only mode will not flag Tri-C institutional rules.
+
+    **2. Confidence filter** — check the confidence filter dropdown in the suggestion panel. If it is set to **High only** or **High + Medium**, Low confidence suggestions are hidden. Switch to **All** to see every flag the proofreader detected.
+
+    If the issue still is not flagged after confirming both settings, the relevant rule may not yet exist in the rule set. Use the **"Report rule"** link on any suggestion card, or email marketing-tech@tri-c.edu to request that the rule be added.
+  </Accordion>
+
+  <Accordion title="A suggestion seems wrong">
+    The proofreader aims to be accurate, but no automated tool is perfect. If a suggestion conflicts with what you know to be correct style, you have two options:
+
+    - **Reject the suggestion** — click the **✕ (Reject)** button on the suggestion card, or press **Alt+R**. The flag is dismissed and the text is left as written. Rejecting a suggestion has no effect on future sessions.
+    - **Report the rule** — if you believe the rule itself is incorrect or being misapplied, click the **"Report rule"** link at the bottom of the suggestion card. Briefly describe why you think the suggestion is wrong. The marketing tech team reviews all reports and follows up if a rule change is warranted.
+
+    Your feedback helps improve the tool for the whole team, so reporting genuinely incorrect rules is encouraged.
+  </Accordion>
+
+  <Accordion title="Batch job stuck on 'Processing' for more than 10 minutes">
+    Batch jobs typically complete within a few minutes, even for large sets of documents. If a job has shown **Processing** status for more than 10 minutes, it may have stalled.
+
+    **What to do:**
+    1. **Refresh the batch queue** — click the **↻ Refresh** button at the top of the Batch Jobs page. Sometimes the status display does not update automatically.
+    2. **Wait two more minutes** — after refreshing, give the job a brief additional window in case it is finishing a large document.
+    3. **Cancel and resubmit** — if the job still shows Processing after refreshing, click the three-dot menu next to the job and select **Cancel**. Re-upload the same document set to start a new batch job.
+
+    If batch jobs consistently stall on the same set of files, forward the job details and file names to **marketing-tech@tri-c.edu** so the team can investigate whether a specific file is causing the problem.
+  </Accordion>
+
+  <Accordion title="Export downloaded but the document looks different from what I approved">
+    If the exported file does not match what you saw in the proofreader's review panel, the most common cause is that the **source document was a PDF**. Because PDFs are read-only by nature, the proofreader cannot write changes back into the original file format. Instead, it exports the approved text as a new .docx or .txt file, which means the original PDF layout, fonts, and formatting are not preserved.
+
+    **Recommendations:**
+    - Whenever possible, upload **.docx source files** rather than PDFs. Word files support full round-trip editing, so the exported document closely matches the original formatting.
+    - If you only have a PDF, open it in Word first (**File → Open** in Word, which triggers a PDF conversion), make any necessary formatting adjustments, save as .docx, and then upload that file to the proofreader.
+
+    For minor formatting discrepancies in Word exports — such as slightly shifted spacing or font substitutions — reapply your template styles in Word after exporting.
+  </Accordion>
+</AccordionGroup>
+
+---
+
+<CardGroup cols={1}>
+  <Card title="Contact Support" icon="envelope" href="mailto:marketing-tech@tri-c.edu">
+    Email the marketing tech team at marketing-tech@tri-c.edu for issues not covered here. Include your employee ID, a description of the problem, and any error messages or screenshots you can share to help the team respond quickly.
+  </Card>
+</CardGroup>

@@ -1,0 +1,76 @@
+---
+title: "Custom Proofreading Rules: Build Your Team's Style"
+sidebarTitle: "Custom Rules"
+description: "Learn how to create, edit, and manage custom rules that extend the built-in AP and Tri-C checks with your team's terminology and brand preferences."
+---
+
+Custom rules let your team extend the built-in AP Style and Tri-C institutional checks with the specific terminology, phrasing standards, and evolving brand guidance that matter most to your department. Whether you need to flag an outdated campaign tagline, enforce the spelling of a new program name, or ensure every printed piece includes a required legal disclaimer, custom rules give you precise control over what the proofreader surfaces — on top of everything it already checks automatically.
+
+## Types of Custom Rules
+
+<CardGroup cols={2}>
+  <Card title="Find & Replace" icon="magnifying-glass">
+    Flag a specific word or phrase in copy and always suggest a designated replacement. Use this rule type when you want to retire old language and consistently steer writers toward an approved alternative.
+  </Card>
+  <Card title="Avoid Phrase" icon="ban">
+    Mark a word or phrase as disallowed and surface a flag whenever it appears — without prescribing a specific replacement. Use this type when the correction depends on context and you want the writer to choose the right alternative themselves.
+  </Card>
+  <Card title="Preferred Spelling" icon="spell-check">
+    Enforce a specific spelling, hyphenation, or capitalization for a term that might otherwise appear multiple ways in copy. Use this type for program names, product names, or branded terminology with non-obvious formatting.
+  </Card>
+  <Card title="Required Phrase" icon="circle-check">
+    Flag a document when a required word or phrase is absent. Use this type to ensure that legal disclaimers, accreditation statements, or mandatory disclosures are always present in the final copy.
+  </Card>
+</CardGroup>
+
+## Adding a Custom Rule
+
+Follow these steps to create a new custom rule in the Tri-C Style Proofreader:
+
+<Steps>
+  <Step title="Open Settings">
+    Click the **Settings** icon (gear icon) in the top navigation bar. The Settings panel will open in a side drawer.
+  </Step>
+  <Step title="Navigate to Custom Rules">
+    Select **Custom Rules** from the left sidebar within the Settings panel. You will see a list of any rules your team has already created, along with an option to add new ones.
+  </Step>
+  <Step title="Click 'Add Rule'">
+    Click the **Add Rule** button at the top right of the Custom Rules list. A rule creation form will appear.
+  </Step>
+  <Step title="Choose a Rule Type">
+    Select one of the four rule types from the dropdown: **Find & Replace**, **Avoid Phrase**, **Preferred Spelling**, or **Required Phrase**. The fields in the form will update based on the type you choose.
+  </Step>
+  <Step title="Fill In the Rule Fields">
+    Complete the form fields for your rule:
+    - **Trigger phrase** — the exact word or phrase the proofreader should detect
+    - **Replacement** — the suggested correction (Find & Replace and Preferred Spelling only)
+    - **Explanation** — a brief note shown to writers in the suggestion card, explaining why the flag was raised
+    - **Confidence level** — choose Error, Warning, or Suggestion to control how prominently the flag appears in results
+  </Step>
+  <Step title="Save the Rule">
+    Click **Save Rule**. The rule activates immediately — all future proofreads in your workspace will apply it from that point forward. No additional setup or publishing step is required.
+  </Step>
+</Steps>
+
+## Editing and Deleting Rules
+
+Each rule in your Custom Rules list displays two action icons on its card. Click the **pencil icon** to open the rule in edit mode and update any of its fields — your changes take effect as soon as you save. Click the **trash icon** to permanently delete the rule. Deleted rules cannot be recovered, so confirm that the rule is no longer needed before deleting it.
+
+## Rule Scope
+
+<Tabs>
+  <Tab title="Workspace Rules">
+    Workspace Rules apply to every member of your team. When a Workspace Rule is triggered, it appears in the proofreading results for all users in the workspace — regardless of who created the document or which account is signed in. Use Workspace Rules for official brand standards, required disclaimers, and any terminology that should be consistent across your entire department.
+
+    <Note>
+      Only **workspace admins** can create, edit, or delete Workspace Rules. If you need a Workspace Rule added or changed and you do not have admin access, contact your workspace administrator.
+    </Note>
+  </Tab>
+  <Tab title="Personal Rules">
+    Personal Rules apply only to your own proofreading sessions. Other members of your workspace cannot see or be affected by rules you create in your personal rule set. Use Personal Rules for individual workflow preferences, draft-stage reminders, or terminology experiments you are testing before proposing them as Workspace Rules.
+  </Tab>
+</Tabs>
+
+<Warning>
+  Custom rules always run **after** built-in rules. If a word or phrase is flagged by both a built-in AP or Tri-C rule and one of your custom rules, the proofreader will surface both suggestion cards — one for each rule. Review each suggestion independently, since they may offer different explanations or replacement options for the same text.
+</Warning>
